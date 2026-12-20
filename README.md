@@ -78,15 +78,15 @@ erDiagram
 
 - **Language:** C#
 - **UI:** Windows Forms (.NET Framework 4.8)
-- **Database:** SQL Server (LocalDB) with stored procedures
+- **Database:** SQL Server with stored procedures
 - **Data access:** ADO.NET (`SqlConnection`, `SqlCommand`, `SqlDataReader`), and every query uses parameters
 - **Tools:** Visual Studio, SQL Server Management Studio
 
 ## ▶️ Getting started
 
 1. Clone the repository.
-2. Open `Database/ContactsDB.sql` in SQL Server Management Studio and run it. It creates the `ContactsDB` database with its tables, procedures and the list of countries.
-3. The connection string in `ContactsApp.DataAccess/DataSettings.cs` uses `(localdb)\MSSQLLocalDB`. Change it if you use another SQL Server.
+2. Copy `Database/ContactsDB.bak` to the backup folder of your SQL Server, for example `C:\Program Files\Microsoft SQL Server\MSSQL17.MSSQLSERVER\MSSQL\Backup`. In SQL Server Management Studio right-click **Databases**, choose **Restore Database**, then **Device**, select the file and press **OK**. The backup needs SQL Server 2025 or later.
+3. The connection string in `ContactsApp.DataAccess/DataSettings.cs` uses the default SQL Server on the same computer (`.`). Change it if your server has another name.
 4. Open `ContactsApp.sln` in Visual Studio, right-click **WindowsFormsApp1-3tier** and choose **Set as Startup Project**, then press **F5**.
 
 ---
